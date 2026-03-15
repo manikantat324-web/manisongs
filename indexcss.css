@@ -1,0 +1,96 @@
+#d1
+{
+height:110px;
+width:1520px;
+background-color:rgba(171,171,175,1);
+display:flex;
+position:relative;
+
+#d1i
+{
+height:70px;
+width:70px;
+border-radius:40px;
+margin:10px 10px 35px 30px;
+}
+#search
+{
+height:50px;
+width:800px;
+margin:30px 200px 35px 270px;
+border-radius:40px;
+font-size:20px;
+}
+#ip1:hover
+{
+border:5px solid black;
+}
+}
+
+#d2
+{
+height:50px;
+width:1520px;
+background-color:rgba(120,120,120,1);
+display:flex;
+justify-content:space-evenly;
+
+a
+{
+color:white;
+font-size: 30px;
+text-decoration:none;
+
+}
+
+
+a:active
+{
+color:blue;
+}
+a:hover
+{
+text-decoration:underline;
+}
+}
+
+
+
+
+
+.container
+{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+column-gap: 30px;
+height: 450px;
+width: 330;
+margin-left:40px;
+.songs_card
+{
+background-color:skyblue;
+margin:10px;
+border-radius:10px;
+}
+.songs_card img
+{
+height:300px;
+width:300px;
+margin:20px 7px 10px 9px;
+border-radius:10px;
+}
+}
+
+.songs_card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+#H1
+{
+height:100px;
+grid-column: 1/ 4 span;
+margin-left:2px;
+}
+
+

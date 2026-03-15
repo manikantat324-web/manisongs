@@ -1,0 +1,111 @@
+<html>
+<head>
+<title>Mana Songs</title>
+<link rel="stylesheet" href="album.css">
+</head>
+
+<body>
+<input type="text" id="search" placeholder="Search albums..." onkeyup="searchAlbum()">
+
+<h1>Song Albums</h1>
+
+<div class="container">
+
+<div class="card">
+<a href="file:///C:/Users/manikanta%20royal/OneDrive/Documents/manasongs/telugusongs.html" target=_self>
+<img src="images/aaya_sher.jpg">
+Telugu Songs</a>
+</div>
+
+<div class="card">
+<a href="file:///C:/Users/manikanta%20royal/OneDrive/Documents/manasongs/hindisongs.html" target=_self>
+<img src="images/sahiba song.jpg">
+Hindi Songs</a>
+</div>
+
+<div class="card">
+<img src="tamil.jpg">
+<a href="#">TOP BGMS</a>
+</div>
+
+</div>
+
+
+
+
+
+<script>
+
+// Music Player
+var song = document.getElementById("song");
+
+function playSong(){
+song.src="song1.mp3";
+song.play();
+}
+
+function pauseSong(){
+song.pause();
+}
+
+
+// Album Search System
+function searchAlbum(){
+
+let input = document.getElementById("search").value.toLowerCase();
+let albums = document.getElementsByClassName("card");
+
+for(let i = 0; i < albums.length; i++){
+
+let text = albums[i].innerText.toLowerCase();
+
+if(text.includes(input)){
+albums[i].style.display="";
+}else{
+albums[i].style.display="none";
+}
+
+}
+
+}
+
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--- <html>
+<head>
+<title>Mana Songs</title>
+<link rel="stylesheet" href="album.css">
+</head>
+<body>
+<div class="container">
+<div id="b1">
+<img src="chikiri song.jpeg" id="b1m"/>
+<a href="#">Telugu Songs</a>
+</div>
+<div id="b2">
+<a href="#">Hindi Songs</a>
+</div>
+<div id="b3">
+<a href="#">Tamil Songs</a>
+</div>
+
+</div>
+</body>
+</html> --->
